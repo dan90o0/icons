@@ -2,7 +2,7 @@
   "repo": "dan90o0/icons",
   "updated": "2026-12-24",
   "naming": "english-slug",
-  "count": 9,
+  "count": 12,
   "icons": [
     {
       "slug": "crt-girl",
@@ -62,6 +62,36 @@
       "format": "gif",
       "path": "animated/gif/muacloud.gif",
       "size": 4291,
+      "added": "2026-12-24"
+    },
+    {
+      "slug": "qx-altare",
+      "name_zh": "Altare",
+      "category": "misc",
+      "type": "static",
+      "format": "png",
+      "path": "static/png/qx-altare.png",
+      "size": 4042,
+      "added": "2026-12-24"
+    },
+    {
+      "slug": "qx-muacloud",
+      "name_zh": "Muacloud",
+      "category": "misc",
+      "type": "static",
+      "format": "png",
+      "path": "static/png/qx-muacloud.png",
+      "size": 5638,
+      "added": "2026-12-24"
+    },
+    {
+      "slug": "qx-videofast",
+      "name_zh": "VideoFast",
+      "category": "misc",
+      "type": "static",
+      "format": "png",
+      "path": "static/png/qx-videofast.png",
+      "size": 9943,
       "added": "2026-12-24"
     },
     {
