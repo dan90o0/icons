@@ -2,7 +2,7 @@
   "repo": "dan90o0/icons",
   "updated": "2026-12-24",
   "naming": "english-slug",
-  "count": 15,
+  "count": 16,
   "icons": [
     {
       "slug": "crt-girl",
@@ -102,6 +102,16 @@
       "format": "png",
       "path": "static/png/qx-muacloud-144.png",
       "size": 2915,
+      "added": "2026-12-24"
+    },
+    {
+      "slug": "qx-muacloud-key-sub",
+      "name_zh": "Muacloud",
+      "category": "misc",
+      "type": "static",
+      "format": "png",
+      "path": "static/png/qx-muacloud-key-sub.png",
+      "size": 1562,
       "added": "2026-12-24"
     },
     {

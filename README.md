@@ -144,7 +144,7 @@ https://cdn.jsdelivr.net/gh/dan90o0/icons@main/All-Icon.json
 | <img src="https://cdn.jsdelivr.net/gh/dan90o0/icons@main/animated/gif/suis-dance.gif" width="32" alt="suis-dance"> | `suis-dance` | suis-dance | gif | 522.0 KB | `animated/gif/suis-dance.gif` |
 | <img src="https://cdn.jsdelivr.net/gh/dan90o0/icons@main/animated/gif/x-2125926695010254937.gif" width="32" alt="x-2125926695010254937"> | `x-2125926695010254937` | 生徒会にも穴はある | gif | 687.7 KB | `animated/gif/x-2125926695010254937.gif` |
 
-### misc（11）
+### misc（12）
 
 | 图标 | 名称 | 中文名 | 格式 | 大小 | 路径 |
 |:---:|---|---|---|---:|---|
@@ -154,6 +154,7 @@ https://cdn.jsdelivr.net/gh/dan90o0/icons@main/All-Icon.json
 | <img src="https://cdn.jsdelivr.net/gh/dan90o0/icons@main/static/png/qx-altare-144.png" width="32" alt="qx-altare-144"> | `qx-altare-144` | Altare | png | 2.0 KB | `static/png/qx-altare-144.png` |
 | <img src="https://cdn.jsdelivr.net/gh/dan90o0/icons@main/static/png/qx-muacloud.png" width="32" alt="qx-muacloud"> | `qx-muacloud` | Muacloud | png | 5.5 KB | `static/png/qx-muacloud.png` |
 | <img src="https://cdn.jsdelivr.net/gh/dan90o0/icons@main/static/png/qx-muacloud-144.png" width="32" alt="qx-muacloud-144"> | `qx-muacloud-144` | Muacloud | png | 2.8 KB | `static/png/qx-muacloud-144.png` |
+| <img src="https://cdn.jsdelivr.net/gh/dan90o0/icons@main/static/png/qx-muacloud-key-sub.png" width="32" alt="qx-muacloud-key-sub"> | `qx-muacloud-key-sub` | Muacloud | png | 1.5 KB | `static/png/qx-muacloud-key-sub.png` |
 | <img src="https://cdn.jsdelivr.net/gh/dan90o0/icons@main/static/png/qx-videofast.png" width="32" alt="qx-videofast"> | `qx-videofast` | VideoFast | png | 9.7 KB | `static/png/qx-videofast.png` |
 | <img src="https://cdn.jsdelivr.net/gh/dan90o0/icons@main/static/png/qx-videofast-144.png" width="32" alt="qx-videofast-144"> | `qx-videofast-144` | VideoFast | png | 5.2 KB | `static/png/qx-videofast-144.png` |
 | <img src="https://cdn.jsdelivr.net/gh/dan90o0/icons@main/animated/gif/videofast.gif" width="32" alt="videofast"> | `videofast` | VideoFast | gif | 6.8 KB | `animated/gif/videofast.gif` |

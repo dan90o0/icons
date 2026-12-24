@@ -1,6 +1,6 @@
 {
     "name": "dan90o0 图标库 · misc",
-    "description": "作者：dan90o0｜更新时间：2026-12-24 13:12｜共 11 个（静态 7 · 动态 4）",
+    "description": "作者：dan90o0｜更新时间：2026-12-24 13:23｜共 12 个（静态 8 · 动态 4）",
     "icons": [
         {
             "name": "Altare",
@@ -25,6 +25,10 @@
         {
             "name": "Muacloud",
             "url": "https://raw.githubusercontent.com/dan90o0/icons/main/static/png/qx-muacloud-144.png"
+        },
+        {
+            "name": "Muacloud",
+            "url": "https://raw.githubusercontent.com/dan90o0/icons/main/static/png/qx-muacloud-key-sub.png"
         },
         {
             "name": "VideoFast",
