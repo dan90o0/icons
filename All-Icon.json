@@ -1,6 +1,6 @@
 {
     "name": "dan90o0 图标库",
-    "description": "作者：dan90o0｜更新时间：2026-12-24 12:58｜共 8 个（静态 1 · 动态 7）",
+    "description": "作者：dan90o0｜更新时间：2026-12-24 12:59｜共 9 个（静态 1 · 动态 8）",
     "icons": [
         {
             "name": "crt-girl",
@@ -25,6 +25,10 @@
         {
             "name": "Muacloud",
             "url": "https://raw.githubusercontent.com/dan90o0/icons/main/animated/gif/muacloud.gif"
+        },
+        {
+            "name": "VideoFast",
+            "url": "https://raw.githubusercontent.com/dan90o0/icons/main/animated/gif/videofast.gif"
         },
         {
             "name": "x-2126011517686653059",

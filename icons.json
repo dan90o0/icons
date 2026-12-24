@@ -2,7 +2,7 @@
   "repo": "dan90o0/icons",
   "updated": "2026-12-24",
   "naming": "english-slug",
-  "count": 8,
+  "count": 9,
   "icons": [
     {
       "slug": "crt-girl",
@@ -62,6 +62,16 @@
       "format": "gif",
       "path": "animated/gif/muacloud.gif",
       "size": 4291,
+      "added": "2026-12-24"
+    },
+    {
+      "slug": "videofast",
+      "name_zh": "VideoFast",
+      "category": "misc",
+      "type": "animated",
+      "format": "gif",
+      "path": "animated/gif/videofast.gif",
+      "size": 6973,
       "added": "2026-12-24"
     },
     {
