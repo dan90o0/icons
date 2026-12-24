@@ -2,7 +2,7 @@
   "repo": "dan90o0/icons",
   "updated": "2026-12-24",
   "naming": "english-slug",
-  "count": 16,
+  "count": 17,
   "icons": [
     {
       "slug": "crt-girl",
@@ -82,6 +82,16 @@
       "format": "png",
       "path": "static/png/qx-altare-144.png",
       "size": 2026,
+      "added": "2026-12-24"
+    },
+    {
+      "slug": "qx-altare-mark-sub",
+      "name_zh": "Altare",
+      "category": "misc",
+      "type": "static",
+      "format": "png",
+      "path": "static/png/qx-altare-mark-sub.png",
+      "size": 1217,
       "added": "2026-12-24"
     },
     {
