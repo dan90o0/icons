@@ -1,6 +1,6 @@
 {
     "name": "dan90o0 图标库",
-    "description": "作者：dan90o0｜更新时间：2026-12-24 13:03｜共 12 个（静态 4 · 动态 8）",
+    "description": "作者：dan90o0｜更新时间：2026-12-24 13:12｜共 15 个（静态 7 · 动态 8）",
     "icons": [
         {
             "name": "crt-girl",
@@ -31,12 +31,24 @@
             "url": "https://raw.githubusercontent.com/dan90o0/icons/main/static/png/qx-altare.png"
         },
         {
+            "name": "Altare",
+            "url": "https://raw.githubusercontent.com/dan90o0/icons/main/static/png/qx-altare-144.png"
+        },
+        {
             "name": "Muacloud",
             "url": "https://raw.githubusercontent.com/dan90o0/icons/main/static/png/qx-muacloud.png"
         },
         {
+            "name": "Muacloud",
+            "url": "https://raw.githubusercontent.com/dan90o0/icons/main/static/png/qx-muacloud-144.png"
+        },
+        {
             "name": "VideoFast",
             "url": "https://raw.githubusercontent.com/dan90o0/icons/main/static/png/qx-videofast.png"
+        },
+        {
+            "name": "VideoFast",
+            "url": "https://raw.githubusercontent.com/dan90o0/icons/main/static/png/qx-videofast-144.png"
         },
         {
             "name": "VideoFast",
