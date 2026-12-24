@@ -229,6 +229,27 @@ def main() -> None:
             print("incoming/ 里没有待处理文件，也没有传 --url。")
             return
         for f in files:
+            # incoming/*.json 若含 {"url": ...}，按链接收录（与 --url 相同），
+            # 这样不用进 Actions 页面填表单，传一个小 json 就能触发。
+            if f.suffix.lower() == ".json":
+                try:
+                    spec = json.loads(f.read_text(encoding="utf-8"))
+                except Exception:
+                    spec = None
+                if isinstance(spec, dict) and str(spec.get("url", "")).startswith("http"):
+                    slug = unique_slug(sanitize(spec.get("slug") or f.stem))
+                    print(f"→ 收录 {f.name} 的链接 as {slug}")
+                    try:
+                        src = download(spec["url"])
+                        process(src, slug, spec.get("zh") or slug,
+                                spec.get("category") or args.category)
+                        f.unlink()
+                        processed += 1
+                    except SystemExit as e:
+                        print(f"  跳过：{e}")
+                    except subprocess.CalledProcessError as e:
+                        print(f"  失败，保留源文件：{e}")
+                    continue
             if f.suffix.lower() not in VIDEO_EXT | IMAGE_EXT | LOTTIE_EXT:
                 print(f"→ 跳过 {f.name}（不是图标格式）")
                 continue
