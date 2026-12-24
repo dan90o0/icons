@@ -1,6 +1,6 @@
 {
     "name": "dan90o0 图标库",
-    "description": "作者：dan90o0｜更新时间：2026-12-24 12:58｜共 7 个（静态 1 · 动态 6）",
+    "description": "作者：dan90o0｜更新时间：2026-12-24 12:58｜共 8 个（静态 1 · 动态 7）",
     "icons": [
         {
             "name": "crt-girl",
@@ -17,6 +17,10 @@
         {
             "name": "生徒会にも穴はある",
             "url": "https://raw.githubusercontent.com/dan90o0/icons/main/animated/gif/x-2125926695010254937.gif"
+        },
+        {
+            "name": "Altare",
+            "url": "https://raw.githubusercontent.com/dan90o0/icons/main/animated/gif/altare.gif"
         },
         {
             "name": "Muacloud",

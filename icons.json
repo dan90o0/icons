@@ -2,7 +2,7 @@
   "repo": "dan90o0/icons",
   "updated": "2026-12-24",
   "naming": "english-slug",
-  "count": 7,
+  "count": 8,
   "icons": [
     {
       "slug": "crt-girl",
@@ -43,6 +43,16 @@
       "path": "animated/gif/x-2125926695010254937.gif",
       "size": 704251,
       "added": "2026-11-27"
+    },
+    {
+      "slug": "altare",
+      "name_zh": "Altare",
+      "category": "misc",
+      "type": "animated",
+      "format": "gif",
+      "path": "animated/gif/altare.gif",
+      "size": 3903,
+      "added": "2026-12-24"
     },
     {
       "slug": "muacloud",
