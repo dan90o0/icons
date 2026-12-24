@@ -1,8 +1,8 @@
 {
   "repo": "dan90o0/icons",
-  "updated": "2026-11-27",
+  "updated": "2026-12-24",
   "naming": "english-slug",
-  "count": 6,
+  "count": 7,
   "icons": [
     {
       "slug": "crt-girl",
@@ -43,6 +43,16 @@
       "path": "animated/gif/x-2125926695010254937.gif",
       "size": 704251,
       "added": "2026-11-27"
+    },
+    {
+      "slug": "muacloud",
+      "name_zh": "Muacloud",
+      "category": "misc",
+      "type": "animated",
+      "format": "gif",
+      "path": "animated/gif/muacloud.gif",
+      "size": 4291,
+      "added": "2026-12-24"
     },
     {
       "slug": "x-2126011517686653059",

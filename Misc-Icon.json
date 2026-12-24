@@ -1,7 +1,11 @@
 {
     "name": "dan90o0 图标库 · misc",
-    "description": "作者：dan90o0｜更新时间：2026-11-27 08:01｜共 2 个（静态 1 · 动态 1）",
+    "description": "作者：dan90o0｜更新时间：2026-12-24 12:58｜共 3 个（静态 1 · 动态 2）",
     "icons": [
+        {
+            "name": "Muacloud",
+            "url": "https://raw.githubusercontent.com/dan90o0/icons/main/animated/gif/muacloud.gif"
+        },
         {
             "name": "x-2126011517686653059",
             "url": "https://raw.githubusercontent.com/dan90o0/icons/main/animated/gif/x-2126011517686653059.gif"
